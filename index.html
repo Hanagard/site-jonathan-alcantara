@@ -30,14 +30,28 @@ footer{border-top:1px solid var(--line);padding:28px 0;font-size:16px}
 video,img{display:block;width:100%;height:auto;border-radius:8px}video{aspect-ratio:16/9;background:#000}
 .telas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.telas button{font:inherit;font-size:16px;color:inherit;background:none;border:1px solid #475569;border-radius:6px;padding:7px 12px;cursor:pointer}
 .telas button:hover{border-color:#10b981}.det{margin-top:48px}ul{padding-left:20px;margin:14px 0 24px}.pf .btn{background:#10b981;color:#06251a}.pf :focus-visible{outline-color:#6ee7b7}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+[id]{scroll-margin-top:90px}a,button{touch-action:manipulation}nav a{color:var(--ink)}
+.heroi{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}.heroi h1{font-size:clamp(38px,5vw,58px)}
+figure{margin:0}figure img{box-shadow:14px 14px 0 #14213d}figcaption{margin-top:28px;font-weight:600}#hora{display:block;font-weight:400;font-variant-numeric:tabular-nums}
+.heroi>*{animation:entra .6s ease-out both}figure{animation-delay:.15s!important}@keyframes entra{from{opacity:0;transform:translateY(18px)}}
+.blocos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.blocos a{grid-column:span 2;display:flex;flex-direction:column;padding:24px;border-radius:10px;color:#14213d;background:#dfe7ff;text-decoration:none;transition:transform .15s}
+.blocos a:nth-child(-n+2){grid-column:span 3}.blocos a:nth-child(1){background:#ffcf33}.blocos a:nth-child(2){background:#1d3fbb;color:#fff}.blocos a:nth-child(4){background:#c9f2e1}.blocos a:nth-child(5){background:#ffe0d6}
+.blocos p{margin:10px 0 18px}.blocos b{margin-top:auto;text-decoration:underline}.blocos a:hover{transform:translateY(-4px)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:0;margin:0;list-style:none;counter-reset:p}.passos li{counter-increment:p;border-top:4px solid var(--sun);padding-top:14px}.passos h3::before{content:counter(p) ". "}
+.telas button[aria-pressed=true]{background:#10b981;border-color:#10b981;color:#06251a}
+@media(max-width:800px){.heroi,.passos,.blocos{grid-template-columns:1fr}.blocos a{grid-column:auto!important}header .w{padding:12px 0}[id]{scroll-margin-top:110px}}
+@media(prefers-reduced-motion:reduce){.heroi>*{animation:none}.blocos a{transition:none}}
 </style>
 </head>
 <body>
 <header><div class="w"><span class="nome">M Alcantara Serviços Digitais</span><nav><a href="#servicos">Serviços</a><a href="#pontoflow">PontoFlow</a><a href="#orcamento">Orçamento</a></nav></div></header>
 <main>
-<div class="topo"><div class="w"><h1>Sites e sistemas para organizar o seu trabalho</h1>
+<div class="topo"><div class="w heroi"><div><h1>Sites e sistemas para organizar o seu trabalho</h1>
 <p>Sou Jonathan Alcantara. Atendo presencialmente em Belém e, à distância, em todo o Brasil. Você fala direto comigo.</p>
-<a class="btn" href="#orcamento">Pedir orçamento</a><a href="https://wa.me/5591984272188">(91) 98427-2188</a></div></div>
+<a class="btn" href="#orcamento">Pedir orçamento</a><a href="https://wa.me/5591984272188">(91) 98427-2188</a></div>
+<figure><a href="#pontoflow"><img src="pontoflow-painel.jpg" width="1496" height="781" alt="Painel do PontoFlow com a situação da equipe no dia"></a>
+<figcaption>PontoFlow, um dos sistemas que desenvolvi <span id="hora"></span></figcaption></figure></div></div>
 <div class="pf" id="pontoflow"><div class="w"><h2>PontoFlow, controle de jornada</h2>
 <p>Sistema de ponto que desenvolvi, com horário oficial do servidor. Toque em uma tela para ver no vídeo. Os dados exibidos são fictícios.</p>
 <video id="v" controls playsinline preload="metadata" poster="pontoflow-poster.jpg"><source src="pontoflow-animacao.mp4" type="video/mp4"></video>
@@ -45,7 +59,8 @@ video,img{display:block;width:100%;height:auto;border-radius:8px}video{aspect-ra
 <div class="dois det"><div><h3>No dia a dia</h3><ul><li>Registro de entrada, intervalo e saída em sequência validada</li><li>Espelho de ponto com exportação em PDF e CSV</li><li>Pedido de ajuste com aprovação ou rejeição</li><li>Escalas como 12×36 e feriados da empresa</li><li>Trilha de auditoria das ações</li></ul>
 <a class="btn" href="#orcamento" id="quero">Quero o PontoFlow na minha empresa</a></div>
 <a href="pontoflow-entrada.jpg"><img src="pontoflow-entrada.jpg" width="1916" height="1035" loading="lazy" alt="Tela de entrada do PontoFlow, com acesso por e-mail e senha"></a></div></div></div>
-<section class="w" id="servicos"><h2>O que eu faço</h2><dl><div><dt><h3>Sites</h3></dt><dd>Uma página para mostrar seu trabalho e receber contatos, que abre bem no celular.</dd></div><div><dt><h3>Sistemas e aplicativos web</h3></dt><dd>Para o controle que hoje está espalhado em papel e conversa de WhatsApp. Funcionam no navegador.</dd></div><div><dt><h3>Aplicativos para celular</h3></dt><dd>Para quando a equipe ou o cliente precisa fazer tudo pelo telefone.</dd></div><div><dt><h3>Planilhas</h3></dt><dd>Organização, fórmulas e automação do que você ainda preenche à mão.</dd></div><div><dt><h3>Dashboards</h3></dt><dd>Seus números reunidos em uma tela, para acompanhar sem montar relatório.</dd></div></dl></section>
+<section class="w" id="servicos"><h2>O que eu faço</h2><div class="blocos"><a href="#orcamento" data-s="Site"><h3>Sites</h3><p>Uma página para mostrar seu trabalho e receber contatos, que abre bem no celular.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Sistema ou aplicativo web"><h3>Sistemas e aplicativos web</h3><p>Para o controle que hoje está espalhado em papel e conversa de WhatsApp. Funcionam no navegador.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Aplicativo para celular"><h3>Aplicativos para celular</h3><p>Para quando a equipe ou o cliente precisa fazer tudo pelo telefone.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Planilha"><h3>Planilhas</h3><p>Organização, fórmulas e automação do que você ainda preenche à mão.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Dashboard"><h3>Dashboards</h3><p>Seus números reunidos em uma tela, para acompanhar sem montar relatório.</p><b>Pedir orçamento</b></a></div></section>
+<section class="w"><h2>Como funciona</h2><ol class="passos"><li><h3>Você conta a ideia</h3>O que quer criar ou melhorar.</li><li><h3>Alinhamos o que precisa</h3>Serviço, objetivo e prazo.</li><li><h3>Seguimos pelo WhatsApp</h3>Você fala direto comigo.</li></ol></section>
 <section class="w" id="orcamento"><h2>Pedir orçamento</h2><div class="dois">
 <form id="f">
 <label>Seu nome<input name="nome" autocomplete="name" required></label>
@@ -67,6 +82,11 @@ f.addEventListener('submit',e=>{e.preventDefault();location.href='https://wa.me/
 const v=document.getElementById('v');
 document.querySelector('.telas').addEventListener('click',e=>{const t=e.target.dataset.t;if(!t)return;v.currentTime=+t;v.play()});
 document.getElementById('quero').addEventListener('click',()=>{f.servico.value='PontoFlow';ver()});
+const bs=[...document.querySelectorAll('.telas button')];
+v.addEventListener('timeupdate',()=>{const at=bs.findLast(b=>v.currentTime>=+b.dataset.t);bs.forEach(b=>b.setAttribute('aria-pressed',b===at))});
+document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{f.servico.value=a.dataset.s;ver()}));
+const relogio=()=>document.getElementById('hora').textContent='Agora em Belém: '+new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Belem',hour:'2-digit',minute:'2-digit'});
+relogio();setInterval(relogio,15000);
 </script>
 </body>
 </html>
