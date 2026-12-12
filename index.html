@@ -2,78 +2,84 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f5f9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#171626" media="(prefers-color-scheme: dark)">
 <title>M Alcantara Serviços Digitais — sites e sistemas em Belém</title>
 <meta name="description" content="Sites, sistemas, aplicativos, planilhas e dashboards. Atendimento presencial em Belém e remoto em todo o Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#f4f5f9;--card:#fff;--ink:#171626;--mute:#4d5870;--line:#c9cfdc;--link:#6d28d9;--sun:#7c3aed}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#171626;--card:#1d2a3b;--ink:#eef1f8;--mute:#b4bdd1;--line:#35425f;--link:#b9a7ff}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
 .w{width:min(1040px,100% - 40px);margin:auto}a{color:var(--link);text-underline-offset:3px}
 h1,h2,h3,.nome{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1,h2,h3{text-wrap:balance}
 h1{font-size:clamp(38px,6.5vw,68px);margin:0 0 20px;max-width:15ch}h2{font-size:32px;margin:0 0 24px}h3{font-size:21px;margin:0}
 header .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 0}.nome{font-weight:700}nav{display:flex;gap:22px}
-.topo{background:var(--sun);color:#171626;padding:72px 0}.topo p{max-width:52ch;margin:0 0 28px}.topo a{color:#171626}
-.btn{display:inline-block;background:#171626;color:#fff;border:0;border-radius:6px;padding:13px 22px;font:700 17px "Source Sans 3",system-ui,sans-serif;cursor:pointer;margin-right:18px}.topo .btn{color:#fff}
-section{padding:64px 0}section+section{border-top:1px solid var(--line)}.topo+section{border:0}
-dl{margin:0}dl div{display:grid;grid-template-columns:1fr 2fr;gap:8px 32px;padding:18px 0;border-top:1px solid var(--line)}dd{margin:0;color:var(--mute)}
+.topo{padding:72px 0}.topo p{max-width:52ch;margin:0 0 28px}
+.btn{display:inline-block;background:#171626;color:#fff;border:0;border-radius:6px;padding:13px 22px;font:700 17px "Source Sans 3",system-ui,sans-serif;cursor:pointer;margin-right:18px}
+section{padding:64px 0}section+section{border-top:1px solid var(--line)}
 .dois{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 label{display:block;font-weight:600;margin-bottom:16px}
 input,select,textarea{display:block;width:100%;margin-top:5px;padding:11px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--mute);border-radius:6px}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
-.previa{background:var(--card);position:sticky;top:20px;border:1px solid var(--line);border-radius:12px 12px 12px 0;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}
+.previa{background:var(--card);position:sticky;top:90px;border:1px solid var(--line);border-radius:12px 12px 12px 0;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:16px}
-@media(max-width:700px){.dois,dl div{grid-template-columns:1fr}.previa{background:var(--card);position:static}.topo{padding:48px 0}}
+@media(max-width:700px){.dois{grid-template-columns:1fr}.previa{position:static}.topo{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .pf{background:#171626;color:#eef1f8;padding:64px 0}.pf a{color:#eef1f8}
 video,img{display:block;width:100%;height:auto;border-radius:8px}video{aspect-ratio:16/9;background:#000}
 .telas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.telas button{font:inherit;font-size:16px;color:inherit;background:none;border:1px solid #475569;border-radius:6px;padding:7px 12px;cursor:pointer}
 .telas button:hover{border-color:#b9a7ff}.det{margin-top:48px}ul{padding-left:20px;margin:14px 0 24px}.pf .btn{background:#b9a7ff;color:#171626}.pf :focus-visible{outline-color:#ede9ff}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-[id]{scroll-margin-top:90px}a,button{touch-action:manipulation}nav a{color:var(--ink)}
+a,button{touch-action:manipulation}nav a{color:var(--ink)}
 .heroi{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}.heroi h1{font-size:clamp(38px,5vw,58px)}
 figure{margin:0}figure img{box-shadow:14px 14px 0 #171626}figcaption{margin-top:28px;font-weight:600}#hora{display:block;font-weight:400;font-variant-numeric:tabular-nums}
 .heroi>*{animation:entra .6s ease-out both}figure{animation-delay:.15s!important}@keyframes entra{from{opacity:0;transform:translateY(18px)}}
 .blocos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.blocos a{grid-column:span 2;display:flex;flex-direction:column;padding:24px;border-radius:10px;color:#171626;background:#ede9ff;text-decoration:none;transition:transform .15s}
-.blocos a:nth-child(-n+2){grid-column:span 3}.blocos a:nth-child(1){background:#171626;color:#fff}.blocos a:nth-child(2){background:#1d2a3b;color:#fff}.blocos a:nth-child(4){background:#fff}
+.blocos a:nth-child(-n+2){grid-column:span 3}.blocos a:nth-child(1){background:#171626;color:#fff;box-shadow:inset 0 0 0 1px #35425f}.blocos a:nth-child(2){background:#1d2a3b;color:#fff}.blocos a:nth-child(4){background:#fff}
 .blocos p{margin:10px 0 18px}.blocos b{margin-top:auto;text-decoration:underline}.blocos a:hover{transform:translateY(-4px)}
 .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:0;margin:0;list-style:none;counter-reset:p}.passos li{counter-increment:p;border-top:4px solid var(--sun);padding-top:14px}.passos h3::before{content:counter(p) ". "}
 .telas button[aria-pressed=true]{background:#b9a7ff;border-color:#b9a7ff;color:#171626}
-@media(max-width:800px){.heroi,.passos,.blocos{grid-template-columns:1fr}.blocos a{grid-column:auto!important}header .w{padding:12px 0}[id]{scroll-margin-top:110px}}
+@media(max-width:800px){.heroi,.passos,.blocos{grid-template-columns:1fr}.blocos a{grid-column:auto!important}header .w{padding:12px 0}html{scroll-padding-top:110px}}
 @media(prefers-reduced-motion:reduce){.heroi>*{animation:none}.blocos a{transition:none}}
 .topo{background:linear-gradient(162deg,#171626 55%,#1d2a3b 55.2%);color:#fff}.topo a{color:#fff}.topo .btn{background:#ede9ff;color:#171626}
 .topo :focus-visible{outline-color:#b9a7ff}figure img{box-shadow:14px 14px 0 #7c3aed}figcaption span{color:#b9a7ff}
+.pular{position:fixed;left:-9999px;top:12px;z-index:10;background:#171626;color:#fff;padding:10px 16px;border-radius:6px}.pular:focus{left:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
-<header><div class="w"><span class="nome">M Alcantara Serviços Digitais</span><nav><a href="#servicos">Serviços</a><a href="#pontoflow">PontoFlow</a><a href="#orcamento">Orçamento</a></nav></div></header>
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="w"><span class="nome" translate="no">M Alcantara Serviços Digitais</span><nav><a href="#servicos">Serviços</a><a href="#pontoflow" translate="no">PontoFlow</a><a href="#orcamento">Orçamento</a></nav></div></header>
+<main id="conteudo" tabindex="-1">
 <div class="topo"><div class="w heroi"><div><h1>Sites e sistemas para organizar o seu trabalho</h1>
 <p>Sou Jonathan Alcantara. Atendo presencialmente em Belém e, à distância, em todo o Brasil. Você fala direto comigo.</p>
-<a class="btn" href="#orcamento">Pedir orçamento</a><a href="https://wa.me/5591984272188">(91) 98427-2188</a></div>
-<figure><a href="#pontoflow"><img src="pontoflow-painel.jpg" width="1496" height="781" alt="Painel do PontoFlow com a situação da equipe no dia"></a>
-<figcaption>PontoFlow, um dos sistemas que desenvolvi <span id="hora"></span></figcaption></figure></div></div>
-<div class="pf" id="pontoflow"><div class="w"><h2>PontoFlow, controle de jornada</h2>
+<a class="btn" href="#orcamento">Pedir orçamento</a><a href="https://wa.me/5591984272188">(91)&nbsp;98427-2188</a></div>
+<figure><a href="#pontoflow"><img src="pontoflow-painel.jpg" width="1496" height="781" fetchpriority="high" alt="Painel do PontoFlow com a situação da equipe no dia"></a>
+<figcaption><span translate="no">PontoFlow</span>, um dos sistemas que desenvolvi <span id="hora"></span></figcaption></figure></div></div>
+<div class="pf" id="pontoflow"><div class="w"><h2><span translate="no">PontoFlow</span>, controle de jornada</h2>
 <p>Sistema de ponto que desenvolvi, com horário oficial do servidor. Toque em uma tela para ver no vídeo. Os dados exibidos são fictícios.</p>
-<video id="v" controls playsinline preload="metadata" poster="pontoflow-poster.jpg"><source src="pontoflow-animacao.mp4" type="video/mp4"></video>
+<video id="v" controls playsinline preload="metadata" poster="pontoflow-poster.jpg" aria-describedby="vdesc"><source src="pontoflow-animacao.mp4" type="video/mp4"></video>
+<p class="sr" id="vdesc">O vídeo percorre as telas Painel, Alertas, Funcionários, Espelho de ponto, Banco de horas, Ajustes, Relatórios, Jornadas, Calendário e Auditoria.</p>
 <div class="telas"><button type="button" data-t="7">Painel</button><button type="button" data-t="11">Alertas</button><button type="button" data-t="15">Funcionários</button><button type="button" data-t="18">Espelho de ponto</button><button type="button" data-t="22">Banco de horas</button><button type="button" data-t="25">Ajustes</button><button type="button" data-t="29">Relatórios</button><button type="button" data-t="33">Jornadas</button><button type="button" data-t="36">Calendário</button><button type="button" data-t="40">Auditoria</button></div>
 <div class="dois det"><div><h3>No dia a dia</h3><ul><li>Registro de entrada, intervalo e saída em sequência validada</li><li>Espelho de ponto com exportação em PDF e CSV</li><li>Pedido de ajuste com aprovação ou rejeição</li><li>Escalas como 12×36 e feriados da empresa</li><li>Trilha de auditoria das ações</li></ul>
-<a class="btn" href="#orcamento" id="quero">Quero o PontoFlow na minha empresa</a></div>
+<a class="btn" href="#orcamento" id="quero">Quero o <span translate="no">PontoFlow</span> na minha empresa</a></div>
 <a href="pontoflow-entrada.jpg"><img src="pontoflow-entrada.jpg" width="1916" height="1035" loading="lazy" alt="Tela de entrada do PontoFlow, com acesso por e-mail e senha"></a></div></div></div>
-<section class="w" id="servicos"><h2>O que eu faço</h2><div class="blocos"><a href="#orcamento" data-s="Site"><h3>Sites</h3><p>Uma página para mostrar seu trabalho e receber contatos, que abre bem no celular.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Sistema ou aplicativo web"><h3>Sistemas e aplicativos web</h3><p>Para o controle que hoje está espalhado em papel e conversa de WhatsApp. Funcionam no navegador.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Aplicativo para celular"><h3>Aplicativos para celular</h3><p>Para quando a equipe ou o cliente precisa fazer tudo pelo telefone.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Planilha"><h3>Planilhas</h3><p>Organização, fórmulas e automação do que você ainda preenche à mão.</p><b>Pedir orçamento</b></a><a href="#orcamento" data-s="Dashboard"><h3>Dashboards</h3><p>Seus números reunidos em uma tela, para acompanhar sem montar relatório.</p><b>Pedir orçamento</b></a></div></section>
+<section class="w" id="servicos"><h2>O que eu faço</h2><div class="blocos"><a href="#orcamento" data-s="Site"><h3>Sites</h3><p>Uma página para mostrar seu trabalho e receber contatos, que abre bem no celular.</p><b>Pedir orçamento de site</b></a><a href="#orcamento" data-s="Sistema ou aplicativo web"><h3>Sistemas e aplicativos web</h3><p>Para o controle que hoje está espalhado em papel e conversa de WhatsApp. Funcionam no navegador.</p><b>Pedir orçamento de sistema</b></a><a href="#orcamento" data-s="Aplicativo para celular"><h3>Aplicativos para celular</h3><p>Para quando a equipe ou o cliente precisa fazer tudo pelo telefone.</p><b>Pedir orçamento de aplicativo</b></a><a href="#orcamento" data-s="Planilha"><h3>Planilhas</h3><p>Organização, fórmulas e automação do que você ainda preenche à mão.</p><b>Pedir orçamento de planilha</b></a><a href="#orcamento" data-s="Dashboard"><h3>Dashboards</h3><p>Seus números reunidos em uma tela, para acompanhar sem montar relatório.</p><b>Pedir orçamento de dashboard</b></a></div></section>
 <section class="w"><h2>Como funciona</h2><ol class="passos"><li><h3>Você conta a ideia</h3>O que quer criar ou melhorar.</li><li><h3>Alinhamos o que precisa</h3>Serviço, objetivo e prazo.</li><li><h3>Seguimos pelo WhatsApp</h3>Você fala direto comigo.</li></ol></section>
 <section class="w" id="orcamento"><h2>Pedir orçamento</h2><div class="dois">
 <form id="f">
-<label>Seu nome<input name="nome" autocomplete="name" required></label>
+<label>Seu nome<input name="nome" autocomplete="name" placeholder="Ex.: Maria Souza…" required></label>
 <label>O que você precisa<select name="servico" required><option value="">Escolha</option><option>PontoFlow</option><option>Site</option><option>Sistema ou aplicativo web</option><option>Aplicativo para celular</option><option>Planilha</option><option>Dashboard</option><option>Ainda não sei</option></select></label>
-<label>Conte como é hoje e o que quer mudar<textarea name="desc" rows="4" required></textarea></label>
-<label>Prazo (opcional)<input name="prazo"></label>
+<label>Conte como é hoje e o que quer mudar<textarea name="desc" rows="4" autocomplete="off" placeholder="Ex.: preciso de um site para minha clínica, hoje divulgo só no Instagram…" required></textarea></label>
+<label>Prazo (opcional)<input name="prazo" autocomplete="off" placeholder="Ex.: até o fim de janeiro…"></label>
 <button class="btn">Abrir no WhatsApp</button>
 </form>
 <div class="previa" id="p"></div></div></section>
 </main>
-<footer><div class="w">M Alcantara Serviços Digitais, Belém (PA). <a href="mailto:jonathanmarquesdealcantara@gmail.com">jonathanmarquesdealcantara@gmail.com</a></div></footer>
+<footer><div class="w"><span translate="no">M Alcantara Serviços Digitais</span>, Belém (PA). <a href="mailto:jonathanmarquesdealcantara@gmail.com">jonathanmarquesdealcantara@gmail.com</a></div></footer>
 <script>
 const f=document.getElementById('f'),p=document.getElementById('p');
 function msg(){const d=Object.fromEntries(new FormData(f));
@@ -85,7 +91,7 @@ const v=document.getElementById('v');
 document.querySelector('.telas').addEventListener('click',e=>{const t=e.target.dataset.t;if(!t)return;v.currentTime=+t;v.play()});
 document.getElementById('quero').addEventListener('click',()=>{f.servico.value='PontoFlow';ver()});
 const bs=[...document.querySelectorAll('.telas button')];
-v.addEventListener('timeupdate',()=>{const at=bs.findLast(b=>v.currentTime>=+b.dataset.t);bs.forEach(b=>b.setAttribute('aria-pressed',b===at))});
+v.addEventListener('timeupdate',()=>{const at=bs.filter(b=>v.currentTime>=+b.dataset.t).pop();bs.forEach(b=>b.setAttribute('aria-pressed',b===at))});
 document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{f.servico.value=a.dataset.s;ver()}));
 const relogio=()=>document.getElementById('hora').textContent='Agora em Belém: '+new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Belem',hour:'2-digit',minute:'2-digit'});
 relogio();setInterval(relogio,15000);
