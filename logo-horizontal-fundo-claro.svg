@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-label="M Alcantara Soluções Digitais">
+<g transform="translate(20,40) scale(1.05)"><defs>
+<linearGradient id="sihl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b5f6e"/><stop offset="1" stop-color="#2a2d3a"/></linearGradient>
+<linearGradient id="puhl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b57bff"/><stop offset="1" stop-color="#5b14d6"/></linearGradient>
+<linearGradient id="orhl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b2ff7"/><stop offset="0.5" stop-color="#c9a2ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient>
+<clipPath id="clhl"><rect x="0" y="0" width="100" height="200"/></clipPath>
+<clipPath id="crhl"><rect x="100" y="0" width="100" height="200"/></clipPath>
+</defs>
+<g transform="translate(100,104) rotate(-18)"><path d="M -92 0 A 92 26 0 0 1 92 0" fill="none" stroke="url(#orhl)" stroke-width="5" stroke-linecap="round"/></g>
+<polygon points="30,152 30,52 62,52 100,112 138,52 170,52 170,152 142,152 142,98 108,152 92,152 58,98 58,152" fill="url(#sihl)" clip-path="url(#clhl)"/>
+<polygon points="30,152 30,52 62,52 100,112 138,52 170,52 170,152 142,152 142,98 108,152 92,152 58,98 58,152" fill="url(#puhl)" clip-path="url(#crhl)"/>
+<g transform="translate(100,104) rotate(-18)"><path d="M 92 0 A 92 26 0 0 1 -92 0" fill="none" stroke="url(#orhl)" stroke-width="5" stroke-linecap="round"/><path d="M 92 0 A 92 26 0 0 1 -92 0" fill="none" stroke="#2a2d3a" stroke-width="1.5" stroke-linecap="round" transform="translate(0,6)" opacity=".8"/></g>
+<rect x="182" y="60" width="10" height="10" fill="url(#puhl)"/><rect x="196" y="46" width="8" height="8" fill="#7b2ff7"/><rect x="182" y="78" width="8" height="8" fill="url(#sihl)"/><rect x="196" y="70" width="8" height="8" fill="url(#puhl)"/><rect x="196" y="92" width="6" height="6" fill="#7b2ff7"/><rect x="182" y="98" width="6" height="6" fill="url(#sihl)"/><rect x="208" y="82" width="5" height="5" fill="#7b2ff7"/><rect x="208" y="56" width="5" height="5" fill="url(#puhl)"/></g>
+<text x="270" y="150" font-family="'Orbitron','Rajdhani','Exo 2','Segoe UI',Arial,sans-serif" font-size="64" font-weight="700" fill="#1d1f2b" letter-spacing="2">M ALCANTARA</text>
+<text x="272" y="205" font-family="'Orbitron','Rajdhani','Exo 2','Segoe UI',Arial,sans-serif" font-size="34" font-weight="500" fill="#5b14d6" letter-spacing="9">SOLUÇÕES DIGITAIS</text>
+<line x1="272" y1="230" x2="940" y2="230" stroke="#7b2ff7" stroke-width="2"/>
+<circle cx="272" cy="230" r="5" fill="#7b2ff7"/><circle cx="940" cy="230" r="5" fill="#7b2ff7"/>
+</svg>
